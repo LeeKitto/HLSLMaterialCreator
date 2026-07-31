@@ -1,7 +1,7 @@
 # HLSL Material Creator
 
 HLSL Material Creator is an Unreal Engine editor plugin for creating materials from HLSL Custom node code.
-You can get form (Fab)[https://www.fab.com/listings/8ef8ce93-6b0d-471c-a88b-431ceea900ef]
+You can get form [Fab](https://www.fab.com/listings/8ef8ce93-6b0d-471c-a88b-431ceea900ef)
 
 ## Features
 
